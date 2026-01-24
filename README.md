@@ -98,6 +98,6 @@ This project is intended for learning and portfolio purposes, focusing on explor
 
 ---
 
-## Author
+### Author
 
 Getachew Alebachew
